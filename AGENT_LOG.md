@@ -31,3 +31,4 @@
   about improved accuracy. Drafting the change preceded baseline execution because of
   the user's files-only constraint; this differs from the packet's preferred chronology.
 - Stage 2 executed: frozen baseline and six-view run on 480 frames; six tests passed. Contact sheets showed Q08 improved, Q07 regressed, and Q05 remained wrong. Decision: retain both methods and report the mixed result without editing answers.
+- Stage 3: saved all 20 Stage 2 outputs before changing search. Fitted a scalar threshold using Q01,Q02,Q14,Q16 only. Eight tests passed. Evaluation showed overlapping positive/negative scores, a retained false helmet match and genuine matches lost; documented a negative result.

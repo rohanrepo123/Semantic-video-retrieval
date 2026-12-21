@@ -98,3 +98,5 @@ See AGENT_LOG.md for verification decisions.
 - [CLIP paper](https://proceedings.mlr.press/v139/radford21a/radford21a.pdf)
 - [Transformers CLIP documentation](https://huggingface.co/docs/transformers/model_doc/clip)
 - [Hugging Face CLIP course](https://huggingface.co/learn/computer-vision-course/en/unit4/multimodal-models/clip-and-relatives/clip)
+
+Stage 3: search now applies a calibrated rejection threshold by default. Use --no-rejection to reproduce Stage 2. See stage3/NOTES.md for the measured negative result and limitations.

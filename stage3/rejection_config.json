@@ -1,0 +1,11 @@
+{
+  "threshold": 0.28523048758506775,
+  "calibration": {
+    "Q01": true,
+    "Q02": true,
+    "Q14": false,
+    "Q16": false
+  },
+  "rule": "FOUND iff top fused score >= threshold",
+  "selection": "midpoint between maximum calibration negative and minimum calibration positive"
+}

@@ -94,10 +94,16 @@ def main():
     search_parser.add_argument("--queries", required=True)
     search_parser.add_argument("--out", required=True)
     search_parser.add_argument("--device", choices=["auto", "cpu", "cuda"], default="auto")
+    search_parser.add_argument("--no-rejection", action="store_true", help="Reproduce Stage 2")
     search_parser.set_defaults(func=search)
     args = parser.parse_args()
     try:
         args.func(args)
+        if args.func == search and not args.no_rejection:
+            from rejection import reject_answers
+            config = json.loads((Path(__file__).parent / "stage3/rejection_config.json").read_text())
+            answers = json.loads(Path(args.out).read_text())
+            write_json(args.out, reject_answers(answers, config["threshold"]))
     except (ValueError, OSError) as error:
         parser.exit(1, f"Error: {error}\n")
 

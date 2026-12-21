@@ -1,0 +1,142 @@
+[
+  {
+    "id": "Q01",
+    "split": "calibration",
+    "score": 0.2887503504753113,
+    "before": "FOUND",
+    "after": "FOUND"
+  },
+  {
+    "id": "Q02",
+    "split": "calibration",
+    "score": 0.30507558584213257,
+    "before": "FOUND",
+    "after": "FOUND"
+  },
+  {
+    "id": "Q03",
+    "split": "evaluation",
+    "score": 0.2926279306411743,
+    "before": "FOUND",
+    "after": "FOUND"
+  },
+  {
+    "id": "Q04",
+    "split": "evaluation",
+    "score": 0.2720416188240051,
+    "before": "FOUND",
+    "after": "NOT_FOUND"
+  },
+  {
+    "id": "Q05",
+    "split": "evaluation",
+    "score": 0.2295578122138977,
+    "before": "FOUND",
+    "after": "NOT_FOUND"
+  },
+  {
+    "id": "Q06",
+    "split": "evaluation",
+    "score": 0.23151999711990356,
+    "before": "FOUND",
+    "after": "NOT_FOUND"
+  },
+  {
+    "id": "Q07",
+    "split": "evaluation",
+    "score": 0.2450382113456726,
+    "before": "FOUND",
+    "after": "NOT_FOUND"
+  },
+  {
+    "id": "Q08",
+    "split": "evaluation",
+    "score": 0.26180005073547363,
+    "before": "FOUND",
+    "after": "NOT_FOUND"
+  },
+  {
+    "id": "Q09",
+    "split": "evaluation",
+    "score": 0.28867053985595703,
+    "before": "FOUND",
+    "after": "FOUND"
+  },
+  {
+    "id": "Q10",
+    "split": "evaluation",
+    "score": 0.32013237476348877,
+    "before": "FOUND",
+    "after": "FOUND"
+  },
+  {
+    "id": "Q11",
+    "split": "evaluation",
+    "score": 0.2791922390460968,
+    "before": "FOUND",
+    "after": "NOT_FOUND"
+  },
+  {
+    "id": "Q12",
+    "split": "evaluation",
+    "score": 0.29386502504348755,
+    "before": "FOUND",
+    "after": "FOUND"
+  },
+  {
+    "id": "Q13",
+    "split": "evaluation",
+    "score": 0.2968098223209381,
+    "before": "FOUND",
+    "after": "FOUND"
+  },
+  {
+    "id": "Q14",
+    "split": "calibration",
+    "score": 0.2817106246948242,
+    "before": "FOUND",
+    "after": "NOT_FOUND"
+  },
+  {
+    "id": "Q15",
+    "split": "evaluation",
+    "score": 0.2593325078487396,
+    "before": "FOUND",
+    "after": "NOT_FOUND"
+  },
+  {
+    "id": "Q16",
+    "split": "calibration",
+    "score": 0.2763785719871521,
+    "before": "FOUND",
+    "after": "NOT_FOUND"
+  },
+  {
+    "id": "Q17",
+    "split": "evaluation",
+    "score": 0.25872671604156494,
+    "before": "FOUND",
+    "after": "NOT_FOUND"
+  },
+  {
+    "id": "Q18",
+    "split": "evaluation",
+    "score": 0.3065558969974518,
+    "before": "FOUND",
+    "after": "FOUND"
+  },
+  {
+    "id": "Q19",
+    "split": "evaluation",
+    "score": 0.2577803134918213,
+    "before": "FOUND",
+    "after": "NOT_FOUND"
+  },
+  {
+    "id": "Q20",
+    "split": "evaluation",
+    "score": 0.2340492606163025,
+    "before": "FOUND",
+    "after": "NOT_FOUND"
+  }
+]

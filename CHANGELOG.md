@@ -13,3 +13,7 @@
 - Added single strongest-frame answers, query timing, and top-five diagnostics.
 - Added reproducible contact-sheet generation, dependency pins, and verification tests.
 - Added dataset attribution and an agent log. Original footage and weights are excluded.
+
+## Stage 3
+- Added calibrated NOT_FOUND output and --no-rejection reproduction flag.
+- Saved baseline, updated answers, evidence, calibration configuration and failure analysis.
