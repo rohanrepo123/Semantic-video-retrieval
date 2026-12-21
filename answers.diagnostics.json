@@ -1,0 +1,182 @@
+[
+  {
+    "id": "Q01",
+    "text": "Find the indoor waiting area with several rows of benches.",
+    "top5": [
+      {
+        "video": "V1.mp4",
+        "frame": 1410,
+        "seconds": 47.0,
+        "score": 0.2887503206729889
+      },
+      {
+        "video": "V1.mp4",
+        "frame": 1320,
+        "seconds": 44.0,
+        "score": 0.28859594464302063
+      },
+      {
+        "video": "V1.mp4",
+        "frame": 1170,
+        "seconds": 39.0,
+        "score": 0.28805840015411377
+      },
+      {
+        "video": "V1.mp4",
+        "frame": 1260,
+        "seconds": 42.0,
+        "score": 0.2867594361305237
+      },
+      {
+        "video": "V1.mp4",
+        "frame": 1110,
+        "seconds": 37.0,
+        "score": 0.2846827208995819
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "text": "Show a large white bus passing through the foreground of a parking lot.",
+    "top5": [
+      {
+        "video": "V2.mp4",
+        "frame": 555,
+        "seconds": 18.5,
+        "score": 0.29434138536453247
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 615,
+        "seconds": 20.5,
+        "score": 0.2913948595523834
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 495,
+        "seconds": 16.5,
+        "score": 0.28831586241722107
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 435,
+        "seconds": 14.5,
+        "score": 0.27288517355918884
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 900,
+        "seconds": 30.0,
+        "score": 0.24807323515415192
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "text": "Find someone riding a bicycle between parked cars.",
+    "top5": [
+      {
+        "video": "V2.mp4",
+        "frame": 1065,
+        "seconds": 35.5,
+        "score": 0.2926279902458191
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 975,
+        "seconds": 32.5,
+        "score": 0.28848201036453247
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 1710,
+        "seconds": 57.0,
+        "score": 0.2689143121242523
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 1560,
+        "seconds": 52.0,
+        "score": 0.26552829146385193
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 1455,
+        "seconds": 48.5,
+        "score": 0.26519009470939636
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "text": "Find a person seated on a pink or red bench near a window.",
+    "top5": [
+      {
+        "video": "V1.mp4",
+        "frame": 255,
+        "seconds": 8.5,
+        "score": 0.2687278985977173
+      },
+      {
+        "video": "V1.mp4",
+        "frame": 1125,
+        "seconds": 37.5,
+        "score": 0.26526105403900146
+      },
+      {
+        "video": "V1.mp4",
+        "frame": 555,
+        "seconds": 18.5,
+        "score": 0.26512762904167175
+      },
+      {
+        "video": "V1.mp4",
+        "frame": 330,
+        "seconds": 11.0,
+        "score": 0.2609407603740692
+      },
+      {
+        "video": "V1.mp4",
+        "frame": 660,
+        "seconds": 22.0,
+        "score": 0.2608710527420044
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "text": "Show a pedestrian walking left across the foreground after the bus and bicycle are gone.",
+    "top5": [
+      {
+        "video": "V2.mp4",
+        "frame": 570,
+        "seconds": 19.0,
+        "score": 0.22201040387153625
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 630,
+        "seconds": 21.0,
+        "score": 0.22039282321929932
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 495,
+        "seconds": 16.5,
+        "score": 0.21624058485031128
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 1020,
+        "seconds": 34.0,
+        "score": 0.2099739909172058
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 1695,
+        "seconds": 56.5,
+        "score": 0.20503965020179749
+      }
+    ]
+  }
+]

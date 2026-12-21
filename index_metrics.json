@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "model": "openai/clip-vit-base-patch32",
+  "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "device": "cpu",
+  "interval_seconds": 0.5,
+  "index_seconds": 101.09490199999709,
+  "model_load_seconds": 59.635829599996214,
+  "decode_and_encode_seconds": 41.45907620000071,
+  "frames_processed": 240,
+  "frames_per_video": {
+    "V1": 120,
+    "V2": 120
+  },
+  "index_bytes": 459469,
+  "total_index_seconds": 101.20731180000439
+}

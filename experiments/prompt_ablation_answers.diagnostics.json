@@ -1,0 +1,110 @@
+[
+  {
+    "id": "original",
+    "text": "Show a pedestrian walking left across the foreground after the bus and bicycle are gone.",
+    "top5": [
+      {
+        "video": "V2.mp4",
+        "frame": 570,
+        "seconds": 19.0,
+        "score": 0.22201040387153625
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 630,
+        "seconds": 21.0,
+        "score": 0.22039282321929932
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 495,
+        "seconds": 16.5,
+        "score": 0.21624058485031128
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 1020,
+        "seconds": 34.0,
+        "score": 0.2099739909172058
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 1695,
+        "seconds": 56.5,
+        "score": 0.20503965020179749
+      }
+    ]
+  },
+  {
+    "id": "pedestrian_only",
+    "text": "Show a pedestrian walking left across the foreground.",
+    "top5": [
+      {
+        "video": "V2.mp4",
+        "frame": 1695,
+        "seconds": 56.5,
+        "score": 0.2031964212656021
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 1560,
+        "seconds": 52.0,
+        "score": 0.20271171629428864
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 1470,
+        "seconds": 49.0,
+        "score": 0.2020937204360962
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 1635,
+        "seconds": 54.5,
+        "score": 0.1985432654619217
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 1005,
+        "seconds": 33.5,
+        "score": 0.19427193701267242
+      }
+    ]
+  },
+  {
+    "id": "bus_present",
+    "text": "Show a pedestrian walking left across the foreground while a bus is present.",
+    "top5": [
+      {
+        "video": "V2.mp4",
+        "frame": 570,
+        "seconds": 19.0,
+        "score": 0.2419971376657486
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 630,
+        "seconds": 21.0,
+        "score": 0.23717710375785828
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 495,
+        "seconds": 16.5,
+        "score": 0.23549535870552063
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 1695,
+        "seconds": 56.5,
+        "score": 0.21565863490104675
+      },
+      {
+        "video": "V2.mp4",
+        "frame": 1470,
+        "seconds": 49.0,
+        "score": 0.2149730771780014
+      }
+    ]
+  }
+]

@@ -1,0 +1,5 @@
+[
+  {"id": "original", "text": "Show a pedestrian walking left across the foreground after the bus and bicycle are gone."},
+  {"id": "pedestrian_only", "text": "Show a pedestrian walking left across the foreground."},
+  {"id": "bus_present", "text": "Show a pedestrian walking left across the foreground while a bus is present."}
+]

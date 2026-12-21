@@ -1,0 +1,23 @@
+[
+  {
+    "id": "original",
+    "status": "FOUND",
+    "video_id": "V2",
+    "time_s": 19.0,
+    "score": 0.22201040387153625
+  },
+  {
+    "id": "pedestrian_only",
+    "status": "FOUND",
+    "video_id": "V2",
+    "time_s": 56.5,
+    "score": 0.2031964212656021
+  },
+  {
+    "id": "bus_present",
+    "status": "FOUND",
+    "video_id": "V2",
+    "time_s": 19.0,
+    "score": 0.2419971376657486
+  }
+]
