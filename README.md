@@ -1,12 +1,46 @@
 # Semantic video retrieval — Stage 1
 
-**Stage 2 draft:** see [STAGE2.md](STAGE2.md) for execution instructions. The current
-`main.py index` defaults to multiscale indexing; use `baseline_main.py` for the frozen
-Stage 1 commands below. Existing Stage 1 answers and measurements are unchanged.
-The Stage 2 implementation and tests have not been executed.
+Assessment progress: Stage 1 baseline, Stage 2 multiscale experiment, and Stage 3
+rejection experiment are implemented and recorded. See `NOTES.md`,
+`stage2/RESEARCH_NOTES.md`, and `stage3/NOTES.md` for evidence and limitations.
 
 CLIP ViT-B/32 indexes sampled video frames once. A separate process loads the saved
 index and returns one strongest frame per natural-language query.
+
+## Architecture through Stage 3
+
+The indexer decodes each local video sequentially and samples at 0.5 second intervals.
+Each timestamp is relative to the supplied clip. OpenCV converts frames from BGR to RGB;
+the Transformers CLIP processor applies the model's resize, center crop, and normalization.
+PyTorch runs the image encoder in inference mode and stores L2-normalized float32 vectors.
+The compressed NPZ index contains embeddings, video filename, frame number, timestamp,
+model identifier and resolved weight revision. Footage remains outside the repository.
+
+At search time, each text query is encoded once with the same CLIP checkpoint. Exact
+cosine search is a matrix-vector product across indexed frames. The highest scoring
+frame supplies the video ID, timestamp, and score. Diagnostics retain the top five
+frames; the public answer format emits one. The score ranks candidates and is not a
+probability.
+
+Stage 2 adds six image views for every sampled frame: the original global frame, a
+square-padded global frame, and four overlapping padded tiles. Each view uses the same
+CLIP weights. The frame score blends the original global similarity with the strongest
+view similarity, then returns one result per original timestamp. This raised index cost
+substantially and produced mixed retrieval changes; see the paired evidence in `stage2/`.
+
+Stage 3 adds a scalar score threshold. Scores at or above the calibrated threshold keep
+the `FOUND` answer; lower scores produce exactly `{ "id": ..., "status": "NOT_FOUND" }`.
+The threshold was selected from a small four-query calibration subset. It rejected some
+false matches but lost genuine matches and retained a false helmet match. This is a
+measured negative result, not a reliable confidence estimator. Use `--no-rejection` to
+reproduce Stage 2 answers. Stage 3 calibration and per-query outcomes are in `stage3/`.
+
+## Checkpoint history
+
+Stage 1 established CLIP ViT-B/32 frame retrieval, timestamped indexes, and measurements.
+Stage 2 evaluated multi-scale crops for small objects and documented improvements and
+regressions. Stage 3 tested no-match rejection on 20 queries and documented calibration
+limits. Stage 4 temporal reasoning and optimization remain ahead.
 
 ## Setup
 
