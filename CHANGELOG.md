@@ -17,3 +17,7 @@
 ## Stage 3
 - Added calibrated NOT_FOUND output and --no-rejection reproduction flag.
 - Saved baseline, updated answers, evidence, calibration configuration and failure analysis.
+
+## Stage 4
+- Added ordered event-pair retrieval and exact-text embedding cache.
+- Recorded three-pass repeated-search benchmark, fresh-process startup runs, and two timestamped failure analyses.

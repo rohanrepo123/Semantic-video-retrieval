@@ -95,8 +95,12 @@ def main():
     search_parser.add_argument("--out", required=True)
     search_parser.add_argument("--device", choices=["auto", "cpu", "cuda"], default="auto")
     search_parser.add_argument("--no-rejection", action="store_true", help="Reproduce Stage 2")
+    search_parser.add_argument("--legacy", action="store_true", help="Reproduce Stage 3 search")
     search_parser.set_defaults(func=search)
     args = parser.parse_args()
+    if args.func == search and not args.legacy and not args.no_rejection:
+        from temporal import search as temporal_search
+        return temporal_search(args)
     try:
         args.func(args)
         if args.func == search and not args.no_rejection:

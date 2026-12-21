@@ -134,3 +134,5 @@ See AGENT_LOG.md for verification decisions.
 - [Hugging Face CLIP course](https://huggingface.co/learn/computer-vision-course/en/unit4/multimodal-models/clip-and-relatives/clip)
 
 Stage 3: search now applies a calibrated rejection threshold by default. Use --no-rejection to reproduce Stage 2. See stage3/NOTES.md for the measured negative result and limitations.
+
+Stage 4: current search uses ordered before/after evidence and an in-process text-vector cache. See stage4/REPORT.md. Use --legacy for Stage 3 or --no-rejection for Stage 2. Final public answers are in answers.json.

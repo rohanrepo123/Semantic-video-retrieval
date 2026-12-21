@@ -1,0 +1,282 @@
+[
+  {
+    "id": "Q01",
+    "target_clause": "Find the indoor waiting area with several rows of benches.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V1.mp4",
+      "seconds": 47.0
+    },
+    "score": 0.2887503504753113
+  },
+  {
+    "id": "Q02",
+    "target_clause": "Show a large white bus passing through the foreground of a parking lot.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V2.mp4",
+      "seconds": 20.5
+    },
+    "score": 0.30507558584213257
+  },
+  {
+    "id": "Q03",
+    "target_clause": "Find someone riding a bicycle between parked cars.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V2.mp4",
+      "seconds": 35.5
+    },
+    "score": 0.2926279306411743
+  },
+  {
+    "id": "Q04",
+    "target_clause": "Find a person seated on a pink or red bench near a window.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V1.mp4",
+      "seconds": 8.5
+    },
+    "score": 0.2720416188240051
+  },
+  {
+    "id": "Q05",
+    "target_clause": "Show a pedestrian walking left across the foreground",
+    "anchor_clause": "the bus and bicycle are gone.",
+    "relation": "after",
+    "candidate": {
+      "video": "V2.mp4",
+      "seconds": 56.5
+    },
+    "score": 0.23306727409362793,
+    "anchor": {
+      "video": "V2.mp4",
+      "seconds": 32.5
+    }
+  },
+  {
+    "id": "Q06",
+    "target_clause": "Find a camouflage-pattern backpack resting on a black bench.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V1.mp4",
+      "seconds": 39.5
+    },
+    "score": 0.23151999711990356
+  },
+  {
+    "id": "Q07",
+    "target_clause": "Show a small red fire hydrant on grass at the edge of a parking lot.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V2.mp4",
+      "seconds": 24.5
+    },
+    "score": 0.2450382113456726
+  },
+  {
+    "id": "Q08",
+    "target_clause": "Find the silver drink dispensers on a table near the gym bleachers.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V3.mp4",
+      "seconds": 43.5
+    },
+    "score": 0.26180005073547363
+  },
+  {
+    "id": "Q09",
+    "target_clause": "Find the orange snack packets on a folding table near lockers.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V4.mp4",
+      "seconds": 21.0
+    },
+    "score": 0.28867053985595703
+  },
+  {
+    "id": "Q10",
+    "target_clause": "Show a person in a red top standing on the wooden gym floor to the left of the entire block of chairs.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V3.mp4",
+      "seconds": 38.5
+    },
+    "score": 0.32013237476348877
+  },
+  {
+    "id": "Q11",
+    "target_clause": "Find a person in a black jacket, green shoes and a high bun bending over a bag on the floor.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V1.mp4",
+      "seconds": 4.0
+    },
+    "score": 0.2791922390460968
+  },
+  {
+    "id": "Q12",
+    "target_clause": "Find someone in light blue reaching toward the drinks on the table next to the gym bleachers.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V3.mp4",
+      "seconds": 17.0
+    },
+    "score": 0.29386502504348755
+  },
+  {
+    "id": "Q13",
+    "target_clause": "Find a person in a blue shirt getting up from the chair behind the snack table.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V4.mp4",
+      "seconds": 58.0
+    },
+    "score": 0.2968098223209381
+  },
+  {
+    "id": "Q14",
+    "target_clause": "Show a cyclist riding across the wooden floor of the gym.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V3.mp4",
+      "seconds": 48.5
+    },
+    "score": 0.2817106246948242
+  },
+  {
+    "id": "Q15",
+    "target_clause": "Show the small freestanding sign on a slim black pole beside the pale wall in the waiting room.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V4.mp4",
+      "seconds": 27.0
+    },
+    "score": 0.2593325078487396
+  },
+  {
+    "id": "Q16",
+    "target_clause": "Find a bright yellow school bus driving past the parked cars.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V2.mp4",
+      "seconds": 14.5
+    },
+    "score": 0.2763785719871521
+  },
+  {
+    "id": "Q17",
+    "target_clause": "Show a light-colored handbag on a black bench beside a seated person wearing a light top.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V1.mp4",
+      "seconds": 8.5
+    },
+    "score": 0.25872671604156494
+  },
+  {
+    "id": "Q18",
+    "target_clause": "Find a person in the locker-lined hallway wearing a bright yellow motorcycle helmet.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V4.mp4",
+      "seconds": 59.0
+    },
+    "score": 0.3065558969974518
+  },
+  {
+    "id": "Q19",
+    "target_clause": "Show an exchange across the snack table as the customer in dark sunglasses reaches toward the seller.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V4.mp4",
+      "seconds": 16.0
+    },
+    "score": 0.2577803134918213
+  },
+  {
+    "id": "Q20",
+    "target_clause": "Find a red bicycle parked beside the pink bench in the waiting room.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V1.mp4",
+      "seconds": 14.5
+    },
+    "score": 0.2340492606163025
+  },
+  {
+    "id": "Q21",
+    "target_clause": "Find a pedestrian wearing dark clothes, visible to the left of the red SUV on the same driveway.",
+    "anchor_clause": null,
+    "relation": null,
+    "candidate": {
+      "video": "V2.mp4",
+      "seconds": 49.0
+    },
+    "score": 0.28981947898864746
+  },
+  {
+    "id": "Q22",
+    "target_clause": "Show the bus crossing in front of the orange lift",
+    "anchor_clause": "the cyclist appears.",
+    "relation": "before",
+    "candidate": {
+      "video": "V2.mp4",
+      "seconds": 21.0
+    },
+    "score": 0.24571438133716583,
+    "anchor": {
+      "video": "V2.mp4",
+      "seconds": 32.5
+    }
+  },
+  {
+    "id": "Q23",
+    "target_clause": "the customer upright again with the bag on their shoulder at the snack table.",
+    "anchor_clause": "bending down over a black bag",
+    "relation": "after",
+    "candidate": {
+      "video": "V4.mp4",
+      "seconds": 20.5
+    },
+    "score": 0.24276506900787354,
+    "anchor": {
+      "video": "V4.mp4",
+      "seconds": 17.5
+    }
+  },
+  {
+    "id": "Q24",
+    "target_clause": "Show the dark-clothed person walking left across the open gym floor toward the drinks table",
+    "anchor_clause": "someone in light blue has arrived there.",
+    "relation": "after",
+    "candidate": {
+      "video": "V3.mp4",
+      "seconds": 54.5
+    },
+    "score": 0.29134905338287354,
+    "anchor": {
+      "video": "V3.mp4",
+      "seconds": 23.5
+    }
+  }
+]

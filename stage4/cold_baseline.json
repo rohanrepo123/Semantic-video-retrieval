@@ -1,0 +1,12 @@
+{
+  "seconds_from_script_start_to_first_answer": 7.385139399993932,
+  "answer": {
+    "id": "Q01",
+    "status": "FOUND",
+    "video_id": "V1",
+    "time_s": 47.0,
+    "score": 0.2887503504753113
+  },
+  "mode": "baseline",
+  "note": "Fresh Python process; OS filesystem cache not flushed; no model download."
+}

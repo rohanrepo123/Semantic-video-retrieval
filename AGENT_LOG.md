@@ -32,3 +32,4 @@
   the user's files-only constraint; this differs from the packet's preferred chronology.
 - Stage 2 executed: frozen baseline and six-view run on 480 frames; six tests passed. Contact sheets showed Q08 improved, Q07 regressed, and Q05 remained wrong. Decision: retain both methods and report the mixed result without editing answers.
 - Stage 3: saved all 20 Stage 2 outputs before changing search. Fitted a scalar threshold using Q01,Q02,Q14,Q16 only. Eight tests passed. Evaluation showed overlapping positive/negative scores, a retained false helmet match and genuine matches lost; documented a negative result.
+- Stage 4: replaced whole-sentence temporal retrieval with ordered within-video evidence pairs. Ten tests passed. Three timed passes after warm-up showed identical cached/uncached answers and faster repeated search. Retained threshold and attribute failures in the report. User requested local completion without pushing.
