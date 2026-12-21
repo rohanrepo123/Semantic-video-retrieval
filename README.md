@@ -1,5 +1,10 @@
 # Semantic video retrieval — Stage 1
 
+**Stage 2 draft:** see [STAGE2.md](STAGE2.md) for execution instructions. The current
+`main.py index` defaults to multiscale indexing; use `baseline_main.py` for the frozen
+Stage 1 commands below. Existing Stage 1 answers and measurements are unchanged.
+The Stage 2 implementation and tests have not been executed.
+
 CLIP ViT-B/32 indexes sampled video frames once. A separate process loads the saved
 index and returns one strongest frame per natural-language query.
 

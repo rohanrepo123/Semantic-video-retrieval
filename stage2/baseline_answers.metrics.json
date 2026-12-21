@@ -1,0 +1,24 @@
+{
+  "device": "cpu",
+  "query_count": 13,
+  "model": "openai/clip-vit-base-patch32",
+  "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "warm_query_seconds": [
+    0.02138849999755621,
+    0.02458679999836022,
+    0.01665060000232188,
+    0.01656630000070436,
+    0.019597200000134762,
+    0.018467199995939154,
+    0.020614900000509806,
+    0.020733599994855467,
+    0.015173100000538398,
+    0.02119249999668682,
+    0.02066749999357853,
+    0.018832699999620672,
+    0.014999400002125185
+  ],
+  "warm_query_median_seconds": 0.019597200000134762,
+  "warm_query_p95_seconds": 0.02266781999787781,
+  "timing_scope": "text processing, encoding, GPU synchronization through CPU copy, exact ranking; excludes model/index load and JSON I/O"
+}

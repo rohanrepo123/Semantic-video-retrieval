@@ -1,5 +1,12 @@
 # Changelog
 
+## Stage 2 — draft, not executed
+
+- Preserved the Stage 1 entry point in baseline_main.py.
+- Added six-view CLIP indexing and global/local score fusion with the same CLI.
+- Added four-video preparation, paired ranked-evidence reports, and proposed regression tests.
+- Supplied manual execution instructions and pending research notes. No Stage 2 measurements yet.
+
 ## Stage 1
 
 - Added persistent CLIP frame indexing and the required directory/JSON CLI interface.

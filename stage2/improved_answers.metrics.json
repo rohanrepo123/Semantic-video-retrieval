@@ -1,0 +1,26 @@
+{
+  "model": "openai/clip-vit-base-patch32",
+  "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "device": "cpu",
+  "method": "multiscale",
+  "local_weight": 0.4,
+  "query_count": 13,
+  "warm_query_seconds": [
+    0.016022399999201298,
+    0.013023100000282284,
+    0.011679899995215237,
+    0.013540200001443736,
+    0.013894700001401361,
+    0.01246990000072401,
+    0.01495930000237422,
+    0.014944599999580532,
+    0.012580599999637343,
+    0.01696570000058273,
+    0.016724400004022755,
+    0.014167499997711275,
+    0.0121895999982371
+  ],
+  "warm_query_median_seconds": 0.013894700001401361,
+  "warm_query_p95_seconds": 0.016820920002646744,
+  "timing_scope": "warm text encoding, all-view scoring, fusion and ranking; excludes load and serialization"
+}

@@ -1,0 +1,24 @@
+{
+  "schema": 2,
+  "method": "multiscale",
+  "model": "openai/clip-vit-base-patch32",
+  "revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "device": "cpu",
+  "interval_seconds": 0.5,
+  "local_weight": 0.4,
+  "views_per_frame": 6,
+  "sampled_frames": 480,
+  "frames_per_video": {
+    "V1": 120,
+    "V2": 120,
+    "V3": 120,
+    "V4": 120
+  },
+  "image_views_encoded": 2880,
+  "embedding_array_bytes": 5898240,
+  "index_bytes": 5495219,
+  "model_load_seconds": 6.937687900004676,
+  "decode_and_encode_seconds": 239.08132299999852,
+  "total_index_seconds": 246.2664353,
+  "memory_note": "embedding_array_bytes excludes image batches, metadata, weights and temporary copies; not peak RSS"
+}

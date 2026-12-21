@@ -16,6 +16,9 @@ def write_json(path, value):
 
 
 def index(args):
+    if getattr(args, "method", "multiscale") == "multiscale":
+        from stage2_retrieval import build_multiscale
+        return build_multiscale(args)
     directory = Path(args.videos)
     if not directory.is_dir():
         raise ValueError(f"Video directory does not exist: {directory}")
@@ -38,6 +41,11 @@ def index(args):
 
 
 def search(args):
+    with np.load(Path(args.index) / "frames.npz", allow_pickle=False) as stored:
+        schema = json.loads(str(stored["metadata"].item())).get("schema")
+    if schema == 2:
+        from stage2_retrieval import search_multiscale
+        return search_multiscale(args)
     queries = json.loads(Path(args.queries).read_text(encoding="utf-8-sig"))
     if not isinstance(queries, list) or any(not isinstance(q, dict) or "id" not in q or
             not isinstance(q.get("text"), str) or not q["text"].strip() for q in queries):
@@ -79,6 +87,7 @@ def main():
     build_parser.add_argument("--interval", type=float, default=.5)
     build_parser.add_argument("--batch-size", type=int, default=16)
     build_parser.add_argument("--device", choices=["auto", "cpu", "cuda"], default="auto")
+    build_parser.add_argument("--method", choices=["baseline", "multiscale"], default="multiscale")
     build_parser.set_defaults(func=index)
     search_parser = commands.add_parser("search")
     search_parser.add_argument("--index", required=True)
